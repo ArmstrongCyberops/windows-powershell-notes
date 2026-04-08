@@ -35,3 +35,8 @@ Example: cd is an alias for Set-Location
 
 ## Find-Module
 - To search for online modules(collection of cmdlets)
+
+-=--=-=-=-=-=-=-=-=-=-=-=-=-
+
+## Notes
+I will continue to add to this repo as my journey progresses in powershell
